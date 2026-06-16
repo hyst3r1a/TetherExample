@@ -1,0 +1,754 @@
+﻿[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mikle" at "2026-06-14T22:14:33.6404059Z"
+Built from '6000.3/respin/6000.3.6f1-732c1ec89f18' branch; Version is '6000.3.6f1 (bbb010bdb8a3) revision 12300304'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'en' Physical Memory: 32173 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-06-14T22:14:33Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone
+-buildTarget
+Android
+-executeMethod
+Tether.Editor.Headless.HeadlessBuildEntry.Run
+-logFile
+-
+-tetherEntryRequest
+C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal\TetherSessions\_queue\work\bq_01KV436RA8B7S6ZQ77S2153WS8.entry.json
+-tetherEntryResult
+C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal\TetherSessions\_queue\work\bq_01KV436RA8B7S6ZQ77S2153WS8.result.json
+Successfully changed project path to: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone
+C:/Users/mikle/Desktop/Vision/Tether/samples/UnityProject.Minimal.tether-clone
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [42612]  Target information:
+
+Player connection [42612]  * "[IP] 192.168.0.105 [Port] 55505 [Flags] 2 [Guid] 1141669433 [EditorId] 1141669433 [Version] 1048832 [Id] WindowsEditor(7,Michael-PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [42612] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [42612] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-20788" after 0.2 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              a55d1b6b6c6a4a6581e6a3d7a8e57745
+  Correlation Id:          c907873a736ad5187ba9df9d714f2f9f
+  External correlation Id: 5810946329162874826
+  Machine Id:              fOuoPWC560Cq6bSw7PQOOZ8tvWY=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-mikle" (connect: 0.00s, validation: 0.00s, handshake: 0.58s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mikle-notifications" at "2026-06-14T22:14:34.2180995Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 7971970532461-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.58s
+[Licensing::Module] Licensing is initialized (took 0.30s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+[Licensing::Client] Successfully resolved entitlement details
+Targeting platform: Android
+Refreshing native plugins compatible for Editor in 0.05 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.6f1 (bbb010bdb8a3)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/mikle/Desktop/Vision/Tether/samples/UnityProject.Minimal.tether-clone/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 5080 Laptop GPU (ID=0x2c19)
+    Vendor:   NVIDIA
+    VRAM:     16003 MB
+    Driver:   32.0.16.1047
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56788
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.001699 seconds.
+- Loaded All Assemblies, in  0.280 seconds
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 2185 ms
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.462 seconds
+Domain Reload Profiling: 2741ms
+	BeginReloadAssembly (101ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (17ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (30ms)
+	LoadAllAssembliesAndSetupDomain (117ms)
+		LoadAssemblies (84ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (114ms)
+			TypeCache.Refresh (113ms)
+				TypeCache.ScanAssembly (102ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (2462ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (2439ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2250ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (51ms)
+			ProcessInitializeOnLoadAttributes (89ms)
+			ProcessInitializeOnLoadMethodAttributes (46ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+Package Manager log level set to [2]
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 20 packages:
+  Built-in packages:
+    com.unity.multiplayer.center@1.0.1 (location: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\Library\PackageCache\com.unity.multiplayer.center@f01f4ba8d00a)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.test-framework@1.6.0 (location: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\Library\PackageCache\com.unity.test-framework@0b7a23ab2e1d)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\Library\PackageCache\com.unity.modules.physics)
+    com.unity.ext.nunit@2.0.5 (location: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\Library\PackageCache\com.unity.ext.nunit@d8c07649098d)
+  Local packages:
+    com.relay.unity@file:C:\Users\mikle\Desktop\Vision\ClaudeUnityLint\packages\com.relay.unity (location: C:\Users\mikle\Desktop\Vision\ClaudeUnityLint\packages\com.relay.unity)
+    com.tether.cockpit@file:C:\Users\mikle\Desktop\Vision\Tether\src\Tether.Editor (location: C:\Users\mikle\Desktop\Vision\Tether\src\Tether.Editor)
+  Git packages:
+    com.boxqkrtm.ide.cursor@https://github.com/boxqkrtm/com.unity.ide.cursor.git (location: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\Library\PackageCache\com.boxqkrtm.ide.cursor@fd8ff1fb700c)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+[ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:80
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 26.2079ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/mikle/Desktop/Vision/Tether/samples/UnityProject.Minimal.tether-clone
+DisplayProgressbar: Compiling Scripts
+ExitCode: 4 Duration: 0s217ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1300b0aE-inputdata.json
+*** Tundra requires additional run (0.20 seconds), 1 items updated, 209 evaluated
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\netcorerun\netcorerun.exe "C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1300b0aE.dag.json" "Library/Bee/1300b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Users/mikle/Desktop/Vision/Tether/samples/UnityProject.Minimal.tether-clone
+ExitCode: 0 Duration: 0s170ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1300b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/mikle/Desktop/Vision/Tether/samples/UnityProject.Minimal.tether-clone
+ExitCode: 0 Duration: 0s557ms
+Finished compiling graph: 216 nodes, 1633 flattened edges (1559 ToBuild, 16 ToUse), maximum node priority 68
+[177/213    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/Tether.Editor.rsp
+[210/213    0s] Csc Library/Bee/artifacts/1300b0aE.dag/Tether.Editor.dll (+2 others)
+C:\Users\mikle\Desktop\Vision\Tether\src\Tether.Editor\UI\AdbWindow.cs(67,24): warning CS0414: The field 'AdbWindow._logCapturing' is assigned but its value is never used
+[           0s] Csc Library/Bee/artifacts/1300b0aE.dag/Tether.Editor.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[211/213    0s] CopyFiles Library/ScriptAssemblies/Tether.Editor.pdb
+[212/213    0s] CopyFiles Library/ScriptAssemblies/Tether.Editor.dll
+*** Tundra build success (0.54 seconds), 4 items updated, 213 evaluated
+C:\Users\mikle\Desktop\Vision\Tether\src\Tether.Editor\UI\AdbWindow.cs(67,24): warning CS0414: The field 'AdbWindow._logCapturing' is assigned but its value is never used
+AssetDatabase: script compilation time: 1.205962s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.805 seconds
+Refreshing native plugins compatible for Editor in 0.20 ms, found 0 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Relay] Refresh server could not start on port 3006: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+Relay.Unity.Editor.EditorRefreshServer:Start () (at C:/Users/mikle/Desktop/Vision/ClaudeUnityLint/packages/com.relay.unity/Editor/EditorRefreshServer.cs:49)
+Relay.Unity.Editor.EditorRefreshServer:.cctor () (at C:/Users/mikle/Desktop/Vision/ClaudeUnityLint/packages/com.relay.unity/Editor/EditorRefreshServer.cs:29)
+System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.Type[])
+
+(Filename: C:/Users/mikle/Desktop/Vision/ClaudeUnityLint/packages/com.relay.unity/Editor/EditorRefreshServer.cs Line: 49)
+
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.342 seconds
+Domain Reload Profiling: 1146ms
+	BeginReloadAssembly (298ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (55ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (154ms)
+	RebuildCommonClasses (24ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (16ms)
+	LoadAllAssembliesAndSetupDomain (459ms)
+		LoadAssemblies (494ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (28ms)
+			TypeCache.Refresh (23ms)
+				TypeCache.ScanAssembly (17ms)
+			BuildScriptInfoCaches (3ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (343ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (263ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (25ms)
+			SetLoadedEditorAssemblies (2ms)
+			BeforeProcessingInitializeOnLoad (79ms)
+			ProcessInitializeOnLoadAttributes (131ms)
+			ProcessInitializeOnLoadMethodAttributes (24ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Refreshing native plugins compatible for Editor in 0.17 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=66e34c23a6056d64694eb7624715aef8): Total: 2.564 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=428 ms
+		Asset DB Callback time: managed=107 ms, native=9 ms
+		Scripting: domain reloads=1, domain reload time=805 ms, compile time=1207 ms, other=5 ms
+		Project Asset Count: scripts=154, non-scripts=87
+		Asset File Changes: new=1, changed=6, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 9.140ms
+	ApplyChangesToAssetFolders: 0.473ms
+	Scan: 25.003ms
+	OnSourceAssetsModified: 0.722ms
+	CategorizeAssetsWithTransientArtifact: 3.278ms
+	ProcessAssetsWithTransientArtifactChanges: 4.869ms
+	CategorizeAssets: 1.806ms
+	ImportOutOfDateAssets: 344.064ms (-863.526ms without children)
+		CompileScripts: 1207.332ms
+		ReloadNativeAssets: 0.001ms
+		UnloadImportedAssets: 0.087ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.024ms
+		InitializingProgressBar: 0.000ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.000ms
+		OnDemandSchedulerStart: 0.146ms
+	PostProcessAllAssets: 107.115ms
+	Hotreload: 1.012ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.002ms
+	UnloadStreamsBegin: 1.010ms
+	PersistCurrentRevisions: 0.006ms
+	UnloadStreamsEnd: 0.001ms
+	GenerateScriptTypeHashes: 0.680ms
+	Untracked: 2065.650ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Scanning for USB devices : 1.952ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-TetherSampleMinimal
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 567 unused Assets / (1.3 MB). Loaded Objects now: 1160.
+Memory consumption went from 95.8 MB to 94.5 MB.
+Total: 4.765000 ms (FindLiveObjects: 0.087900 ms CreateObjectMapping: 0.022000 ms MarkObjects: 3.988800 ms  DeleteObjects: 0.665600 ms)
+
+[Tether] Headless build bq_01KV436RA8B7S6ZQ77S2153WS8 ΓåÆ C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal\Builds\TetherSampleMinimal.apk
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tether.Editor.Headless.HeadlessBuildEntry:Run () (at C:/Users/mikle/Desktop/Vision/Tether/src/Tether.Editor/Headless/HeadlessBuildEntry.cs:108)
+
+(Filename: C:/Users/mikle/Desktop/Vision/Tether/src/Tether.Editor/Headless/HeadlessBuildEntry.cs Line: 108)
+
+DisplayProgressbar: Checking prerequisites
+Reporting tool paths:
+ JDK: 'C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK'
+ Android SDK: 'C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK'
+ Android NDK: 'C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\PlaybackEngines\AndroidPlayer\NDK'
+ Gradle: 'C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\PlaybackEngines\AndroidPlayer\Tools\gradle' (Gradle Version: '8.13' Android Plugin Version: '8.10.0')
+Android PostProcess task "Checking prerequisites" took 19,9883 ms
+DisplayProgressbar: Detect Java Development Kit (JDK)
+Android PostProcess task "Detect Java Development Kit (JDK)" took 61,408 ms
+DisplayProgressbar: Detecting Android SDK
+AndroidSDKTools:
+
+	root          : C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK
+	cmdline-tools : C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\cmdline-tools\16.0
+	platform-tools: C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\platform-tools
+	build-tools   : C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\build-tools\36.0.0
+
+	adb           : C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\platform-tools\adb.exe
+
+Android PostProcess task "Detecting Android SDK" took 1419,1371 ms
+DisplayProgressbar: Detect Android NDK
+Android PostProcess task "Detect Android NDK" took 0,8828 ms
+Android PostProcess task "Trying to find a suitable Android device" took 0,2764 ms
+DisplayProgressbar: Check resources
+Android PostProcess task "Check resources" took 0,1477 ms
+DisplayProgressbar: Check Android Player Settings
+Android PostProcess task "Check Android Player Settings" took 1,3205 ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 1.0300ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aESkipCompile.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: C:/Users/mikle/Desktop/Vision/Tether/samples/UnityProject.Minimal.tether-clone
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 0s36ms
+*** Tundra build success (0.01 seconds), 0 items updated, 3 evaluated
+Asset Pipeline Refresh (id=e4059f861dda3924095039c9f6957a01): Total: 0.005 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[ScriptCompilation] Requested script compilation because: Recompiling scripts for player build.
+BuildPlayer: start building target 13
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 0.3731ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aP.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: C:/Users/mikle/Desktop/Vision/Tether/samples/UnityProject.Minimal.tether-clone
+ExitCode: 0 Duration: 0s46ms
+[61/65      0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Multiplayer.Center.Common.dll
+[62/65      0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Multiplayer.Center.Common.pdb
+*** Tundra build success (0.03 seconds), 2 items updated, 65 evaluated
+Not rebuilding Data files -- no changes
+Total cache size 270232452
+
+
+Mono dependencies included in the build
+Dependency assembly - System.IO.FileSystem.DriveInfo.dll
+Dependency assembly - System.Runtime.Serialization.Primitives.dll
+Dependency assembly - System.Data.DataSetExtensions.dll
+Dependency assembly - System.IO.Compression.FileSystem.dll
+Dependency assembly - System.AppContext.dll
+Dependency assembly - System.Threading.Tasks.Parallel.dll
+Dependency assembly - System.Windows.dll
+Dependency assembly - System.Net.WebSockets.Client.dll
+Dependency assembly - System.ComponentModel.Annotations.dll
+Dependency assembly - System.IdentityModel.Selectors.dll
+Dependency assembly - System.Collections.Concurrent.dll
+Dependency assembly - System.Security.Cryptography.Cng.dll
+Dependency assembly - System.ServiceModel.Internals.dll
+Dependency assembly - System.Collections.Specialized.dll
+Dependency assembly - System.Net.Http.WebRequest.dll
+Dependency assembly - System.Runtime.Handles.dll
+Dependency assembly - System.Data.Services.Client.dll
+Dependency assembly - System.Net.Http.dll
+Dependency assembly - System.Windows.Forms.dll
+Dependency assembly - System.Security.Principal.Windows.dll
+Dependency assembly - System.Core.dll
+Dependency assembly - System.ServiceModel.Duplex.dll
+Dependency assembly - System.Diagnostics.TraceSource.dll
+Dependency assembly - System.Reflection.Emit.dll
+Dependency assembly - System.ServiceModel.Activation.dll
+Dependency assembly - System.ObjectModel.dll
+Dependency assembly - System.Net.Utilities.dll
+Dependency assembly - System.ServiceModel.dll
+Dependency assembly - System.dll
+Dependency assembly - System.Text.RegularExpressions.dll
+Dependency assembly - System.Resources.ResourceManager.dll
+Dependency assembly - System.Linq.Parallel.dll
+Dependency assembly - Microsoft.Win32.Registry.dll
+Dependency assembly - Mono.Security.dll
+Dependency assembly - System.ServiceModel.Security.dll
+Dependency assembly - System.Security.Cryptography.Encryption.ECDiffieHellman.dll
+Dependency assembly - System.ComponentModel.Primitives.dll
+Dependency assembly - mscorlib.dll
+Dependency assembly - I18N.Rare.dll
+Dependency assembly - System.Data.Common.dll
+Dependency assembly - System.Xml.XDocument.dll
+Dependency assembly - System.Net.HttpListener.dll
+Dependency assembly - System.Xml.XmlSerializer.dll
+Dependency assembly - System.Data.Services.dll
+Dependency assembly - System.Security.Cryptography.Pkcs.dll
+Dependency assembly - System.IdentityModel.dll
+Dependency assembly - System.Web.RegularExpressions.dll
+Dependency assembly - System.Resources.Reader.dll
+Dependency assembly - System.IO.FileSystem.Primitives.dll
+Dependency assembly - System.ComponentModel.DataAnnotations.dll
+Dependency assembly - System.ServiceModel.Discovery.dll
+Dependency assembly - System.ServiceModel.NetTcp.dll
+Dependency assembly - System.Linq.Expressions.dll
+Dependency assembly - System.Threading.Overlapped.dll
+Dependency assembly - System.IO.FileSystem.dll
+Dependency assembly - System.Web.DynamicData.dll
+Dependency assembly - System.Security.Cryptography.RandomNumberGenerator.dll
+Dependency assembly - System.Diagnostics.Debug.dll
+Dependency assembly - System.Runtime.InteropServices.dll
+Dependency assembly - Mono.Data.Sqlite.dll
+Dependency assembly - System.Web.dll
+Dependency assembly - System.ServiceModel.Primitives.dll
+Dependency assembly - System.IO.FileSystem.AccessControl.dll
+Dependency assembly - Mono.Data.Tds.dll
+Dependency assembly - System.Runtime.DurableInstancing.dll
+Dependency assembly - System.ValueTuple.dll
+Dependency assembly - System.Design.dll
+Dependency assembly - System.Windows.Forms.DataVisualization.dll
+Dependency assembly - System.Reflection.Emit.Lightweight.dll
+Dependency assembly - System.Net.WebHeaderCollection.dll
+Dependency assembly - System.Runtime.Serialization.Json.dll
+Dependency assembly - System.Globalization.Calendars.dll
+Dependency assembly - System.Runtime.Extensions.dll
+Dependency assembly - System.Security.Cryptography.Hashing.Algorithms.dll
+Dependency assembly - System.Security.Cryptography.Encryption.ECDsa.dll
+Dependency assembly - System.Xml.XPath.dll
+Dependency assembly - System.ServiceProcess.dll
+Dependency assembly - System.Security.Cryptography.RSA.dll
+Dependency assembly - System.ComponentModel.Composition.dll
+Dependency assembly - System.IO.IsolatedStorage.dll
+Dependency assembly - System.Net.Security.dll
+Dependency assembly - System.Security.Cryptography.DeriveBytes.dll
+Dependency assembly - System.Xml.ReaderWriter.dll
+Dependency assembly - I18N.MidEast.dll
+Dependency assembly - System.IO.Compression.dll
+Dependency assembly - System.Threading.Thread.dll
+Dependency assembly - System.Diagnostics.Contracts.dll
+Dependency assembly - System.Web.ApplicationServices.dll
+Dependency assembly - System.Diagnostics.TraceEvent.dll
+Dependency assembly - System.Web.Extensions.Design.dll
+Dependency assembly - System.Text.Encodings.Web.dll
+Dependency assembly - System.Text.Json.dll
+Dependency assembly - System.IO.Pipes.dll
+Dependency assembly - Tether.Core.dll
+Dependency assembly - System.Security.Cryptography.Encryption.dll
+Dependency assembly - System.Json.dll
+Dependency assembly - System.Net.AuthenticationManager.dll
+Dependency assembly - System.Memory.dll
+Dependency assembly - System.Security.SecureString.dll
+Dependency assembly - System.Linq.Queryable.dll
+Dependency assembly - I18N.West.dll
+Dependency assembly - System.Security.Cryptography.OpenSsl.dll
+Dependency assembly - System.Buffers.dll
+Dependency assembly - System.Configuration.dll
+Dependency assembly - System.Resources.ReaderWriter.dll
+Dependency assembly - System.Security.dll
+Dependency assembly - System.Management.dll
+Dependency assembly - System.Diagnostics.TextWriterTraceListener.dll
+Dependency assembly - System.Runtime.Serialization.Formatters.dll
+Dependency assembly - Microsoft.Bcl.AsyncInterfaces.dll
+Dependency assembly - System.Security.Cryptography.X509Certificates.dll
+Dependency assembly - System.Xml.Xsl.Primitives.dll
+Dependency assembly - System.Numerics.dll
+Dependency assembly - System.Runtime.Serialization.dll
+Dependency assembly - System.ServiceModel.Routing.dll
+Dependency assembly - System.Net.NetworkInformation.dll
+Dependency assembly - System.Reflection.DispatchProxy.dll
+Dependency assembly - System.Net.Cache.dll
+Dependency assembly - System.Xml.XPath.XmlDocument.dll
+Dependency assembly - System.Runtime.Caching.dll
+Dependency assembly - System.IO.Compression.ZipFile.dll
+Dependency assembly - System.IO.UnmanagedMemoryStream.dll
+Dependency assembly - System.Diagnostics.Tracing.dll
+Dependency assembly - System.Runtime.Loader.dll
+Dependency assembly - System.Threading.dll
+Dependency assembly - Unity.Multiplayer.Center.Common.dll
+Dependency assembly - System.Web.Extensions.dll
+Dependency assembly - System.IO.MemoryMappedFiles.dll
+Dependency assembly - System.DirectoryServices.Protocols.dll
+Dependency assembly - System.Data.dll
+Dependency assembly - System.Xml.Linq.dll
+Dependency assembly - System.Xml.XPath.XDocument.dll
+Dependency assembly - System.Drawing.dll
+Dependency assembly - System.Drawing.Primitives.dll
+Dependency assembly - System.EnterpriseServices.dll
+Dependency assembly - System.ComponentModel.TypeConverter.dll
+Dependency assembly - System.Runtime.InteropServices.WindowsRuntime.dll
+Dependency assembly - System.Transactions.dll
+Dependency assembly - System.Net.ServicePoint.dll
+Dependency assembly - System.Net.Sockets.dll
+Dependency assembly - Microsoft.Win32.Registry.AccessControl.dll
+Dependency assembly - netstandard.dll
+Dependency assembly - System.Console.dll
+Dependency assembly - System.Reflection.Primitives.dll
+Dependency assembly - System.Security.Cryptography.Algorithms.dll
+Dependency assembly - System.Threading.Tasks.Extensions.dll
+Dependency assembly - System.Threading.Tasks.dll
+Dependency assembly - System.Collections.dll
+Dependency assembly - System.Text.Encoding.dll
+Dependency assembly - System.Runtime.Serialization.Formatters.Soap.dll
+Dependency assembly - System.Collections.NonGeneric.dll
+Dependency assembly - System.Text.Encoding.CodePages.dll
+Dependency assembly - System.DirectoryServices.dll
+Dependency assembly - System.Runtime.CompilerServices.VisualC.dll
+Dependency assembly - System.Diagnostics.Process.dll
+Dependency assembly - System.Data.Entity.dll
+Dependency assembly - System.Net.Ping.dll
+Dependency assembly - System.Data.OracleClient.dll
+Dependency assembly - System.Globalization.dll
+Dependency assembly - System.Runtime.Remoting.dll
+Dependency assembly - System.Security.Cryptography.Hashing.dll
+Dependency assembly - System.Net.Mail.dll
+Dependency assembly - System.IO.dll
+Dependency assembly - System.Numerics.Vectors.dll
+Dependency assembly - System.Threading.AccessControl.dll
+Dependency assembly - I18N.Other.dll
+Dependency assembly - System.Web.Services.dll
+Dependency assembly - System.Reflection.Extensions.dll
+Dependency assembly - System.Data.Linq.dll
+Dependency assembly - System.IO.FileSystem.Watcher.dll
+Dependency assembly - System.Net.NameResolution.dll
+Dependency assembly - System.Net.dll
+Dependency assembly - System.Runtime.Numerics.dll
+Dependency assembly - System.ServiceProcess.ServiceController.dll
+Dependency assembly - System.ComponentModel.dll
+Dependency assembly - System.Security.Principal.dll
+Dependency assembly - System.Configuration.Install.dll
+Dependency assembly - System.Data.SqlClient.dll
+Dependency assembly - I18N.dll
+Dependency assembly - System.Runtime.Serialization.Xml.dll
+Dependency assembly - System.Reflection.Emit.ILGeneration.dll
+Dependency assembly - System.Security.Claims.dll
+Dependency assembly - I18N.CJK.dll
+Dependency assembly - System.Messaging.dll
+Dependency assembly - System.ServiceModel.Http.dll
+Dependency assembly - System.Diagnostics.StackTrace.dll
+Dependency assembly - System.Reflection.dll
+Dependency assembly - Microsoft.CSharp.dll
+Dependency assembly - System.Runtime.InteropServices.RuntimeInformation.dll
+Dependency assembly - System.Globalization.Extensions.dll
+Dependency assembly - System.Linq.dll
+Dependency assembly - System.Xaml.dll
+Dependency assembly - System.Net.WebSockets.dll
+Dependency assembly - System.Threading.Timer.dll
+Dependency assembly - System.Drawing.Design.dll
+Dependency assembly - System.Runtime.CompilerServices.Unsafe.dll
+Dependency assembly - System.Runtime.dll
+Dependency assembly - System.Security.AccessControl.dll
+Dependency assembly - System.ComponentModel.EventBasedAsync.dll
+Dependency assembly - Accessibility.dll
+Dependency assembly - System.Security.Cryptography.Csp.dll
+Dependency assembly - System.Xml.Serialization.dll
+Dependency assembly - System.Resources.Writer.dll
+Dependency assembly - System.Threading.ThreadPool.dll
+Dependency assembly - Microsoft.Win32.Primitives.dll
+Dependency assembly - System.Security.Cryptography.Primitives.dll
+Dependency assembly - System.Xml.dll
+Dependency assembly - System.Net.Requests.dll
+Dependency assembly - System.Net.Primitives.dll
+Dependency assembly - System.Security.Cryptography.Encryption.Aes.dll
+Dependency assembly - System.Reflection.Context.dll
+Dependency assembly - System.Security.Cryptography.Encoding.dll
+Dependency assembly - System.ServiceModel.Web.dll
+Dependency assembly - System.Diagnostics.FileVersionInfo.dll
+Dependency assembly - System.Reflection.TypeExtensions.dll
+Dependency assembly - System.Xml.XmlDocument.dll
+Dependency assembly - System.Dynamic.Runtime.dll
+Dependency assembly - System.Security.Cryptography.ProtectedData.dll
+Dependency assembly - System.Diagnostics.Tools.dll
+Dependency assembly - System.Text.Encoding.Extensions.dll
+
+Total cache size after purge 268425048, took 00:00:00.2143180
+Asset Pipeline Refresh (id=812a090444d032a4cb407bdae228cde4): Total: 0.019 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+DisplayProgressbar: Initializing
+Android PostProcess task "Initializing" took 0,632 ms
+DisplayProgressbar: Check gradle project collisions
+Android PostProcess task "Check gradle project collisions" took 0,1608 ms
+DisplayProgressbar: Preparing banner
+Android PostProcess task "Preparing banner" took 0,2521 ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 0.1519ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --dagfile="Library/Bee/Playere4dfba5e.dag" --profile="Library/Bee/backend1.traceevents" Player
+WorkingDir: C:/Users/mikle/Desktop/Vision/Tether/samples/UnityProject.Minimal.tether-clone
+*** Tundra build success (0.09 seconds), 0 items updated, 582 evaluated
+DisplayProgressbar: Incremental Player Build
+ExitCode: 0 Duration: 0s107ms
+DisplayProgressbar: Calling IPostGenerateGradleAndroidProject callbacks
+Calling IPostGenerateGradleAndroidProject callbacks on 'C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal.tether-clone\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary':
+Android PostProcess task "Calling IPostGenerateGradleAndroidProject callbacks" took 0,8995 ms
+DisplayProgressbar: Validate Gradle Project
+Android PostProcess task "Validate Gradle Project" took 0,5621 ms
+Android PostProcess task "Unity Services Symbol Upload" took 0,2109 ms
+DisplayProgressbar: Building Gradle project
+Total cache size 268425048
+Total cache size after purge 268425048, took 00:00:00.1742690
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\java.exe -classpath "C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\PlaybackEngines\AndroidPlayer\Tools\gradle\lib\gradle-launcher-8.13.jar" org.gradle.launcher.GradleMain "-Dorg.gradle.jvmargs=-Xmx4096m" "assembleRelease" 
+WorkingDir: C:/Users/mikle/Desktop/Vision/Tether/samples/UnityProject.Minimal.tether-clone/Library/Bee/Android/Prj/IL2CPP/Gradle\launcher
+Android PostProcess task "Building Gradle project" took 8749,2511 ms
+DisplayProgressbar: Building Gradle Symbols
+Android PostProcess task "Building Gradle Symbols" took 0,1625 ms
+DisplayProgressbar: Processing Mapping File
+Android PostProcess task "Processing Mapping File" took 0,2246 ms
+DisplayProgressbar: Moving output package(s)
+Copy 'C:/Users/mikle/Desktop/Vision/Tether/samples/UnityProject.Minimal.tether-clone/Library/Bee/Android/Prj/IL2CPP/Gradle\launcher\build\outputs\apk\release\launcher-release.apk' -> 
+ 'C:/Users/mikle/Desktop/Vision/Tether/samples/UnityProject.Minimal/Builds/TetherSampleMinimal.apk'
+Android PostProcess task "Moving output package(s)" took 6,4549 ms
+Android PostProcess task "Checking Symbols size" took 0,5508 ms
+Refreshing native plugins compatible for Editor in 0.23 ms, found 0 plugins.
+[Tether] APK stamp complete. Session: 01KV43718979WNRK29RQB291M7. APK: C:\Users\mikle\Desktop\Vision\Tether\samples\UnityProject.Minimal\Builds\TetherSampleMinimal_v0.1.0_master_Android_IL2CPP_2026-06-15__2.apk
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Tether.Editor.BuildHooks.TetherLog:Info (string) (at C:/Users/mikle/Desktop/Vision/Tether/src/Tether.Editor/BuildHooks/BuildSessionBinder.cs:141)
+Tether.Editor.BuildHooks.ApkPostprocessHook:RunAsync (UnityEditor.Build.Reporting.BuildReport) (at C:/Users/mikle/Desktop/Vision/Tether/src/Tether.Editor/BuildHooks/ApkPostprocessHook.cs:194)
+Tether.Editor.BuildHooks.ApkPostprocessHook:OnPostprocessBuild (UnityEditor.Build.Reporting.BuildReport) (at C:/Users/mikle/Desktop/Vision/Tether/src/Tether.Editor/BuildHooks/ApkPostprocessHook.cs:37)
+UnityEditor.Build.BuildPipelineInterfaces/<>c__DisplayClass21_0:<OnBuildPostProcess>b__1 (UnityEditor.Build.IPostprocessBuildWithReport)
+UnityEditor.Build.BuildPipelineInterfaces:InvokeCallbackInterfacesPair<UnityEditor.Build.IPostprocessBuild, UnityEditor.Build.IPostprocessBuildWithReport> (System.Collections.Generic.List`1<UnityEditor.Build.IPostprocessBuild>,System.Action`1<UnityEditor.Build.IPostprocessBuild>,System.Collections.Generic.List`1<UnityEditor.Build.IPostprocessBuildWithReport>,System.Action`1<UnityEditor.Build.IPostprocessBuildWithReport>,bool)
+UnityEditor.Build.BuildPipelineInterfaces:OnBuildPostProcess (UnityEditor.Build.Reporting.BuildReport)
+UnityEditor.BuildPipeline:BuildPlayerInternalNoCheck (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[],bool)
+UnityEditor.BuildPipeline:BuildPlayerInternal (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[])
+UnityEditor.BuildPipeline:BuildPlayer (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[])
+UnityEditor.BuildPipeline:BuildPlayer (UnityEditor.BuildPlayerOptions)
+Tether.Editor.Headless.HeadlessBuildEntry:Run () (at C:/Users/mikle/Desktop/Vision/Tether/src/Tether.Editor/Headless/HeadlessBuildEntry.cs:109)
+
+(Filename: C:/Users/mikle/Desktop/Vision/Tether/src/Tether.Editor/BuildHooks/BuildSessionBinder.cs Line: 141)
+
+Refreshing native plugins compatible for Editor in 0.16 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+
+-------------------------------------------------------------------------------
+Build Report
+Information on used Assets is not available, since player data was not rebuilt.
+Do a clean build to view the Asset build report information.
+-------------------------------------------------------------------------------
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 37 unused Assets / (0.5 MB). Loaded Objects now: 1212.
+Memory consumption went from 99.6 MB to 99.1 MB.
+Total: 4.824800 ms (FindLiveObjects: 0.074000 ms CreateObjectMapping: 0.014000 ms MarkObjects: 4.398100 ms  DeleteObjects: 0.338200 ms)
+
+DisplayProgressNotification: Build Successful
+Build Finished, Result: Success.
+##utp:{"type":"PlayerBuildInfo","version":2,"phase":"Immediate","time":1781475291530,"processId":20788,"steps":[{"description":"Preprocess Player","duration":7},{"description":"Prepare For Build","duration":1514},{"description":"ProducePlayerScriptAssemblies","duration":238},{"description":"Verify Build setup","duration":21},{"description":"Prepare assets for target platform","duration":2},{"description":"Prepare splash screen","duration":0},{"description":"Run script only build","duration":46},{"description":"Postprocess built player","duration":9281}],"duration":11109}
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.363 ms
+	Integration:            3.863 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       0.005 ms
+	Total Operation Time:   4.234 ms
+Unloading 0 unused Assets / (0 B). Loaded Objects now: 1212.
+Memory consumption went from 99.0 MB to 99.0 MB.
+Total: 3.874700 ms (FindLiveObjects: 0.053300 ms CreateObjectMapping: 0.009100 ms MarkObjects: 3.808000 ms  DeleteObjects: 0.003700 ms)
+
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\java.exe -classpath "C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\PlaybackEngines\AndroidPlayer\Tools\gradle\lib\gradle-launcher-8.13.jar" org.gradle.launcher.GradleMain "-Dorg.gradle.jvmargs=-Xmx4096m" "--stop" 
+WorkingDir: 
+Killing ADB server in 0,0291459 seconds.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-mikle-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-mikle channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+abort_threads: Failed aborting id: 0000000000000258, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000A0B0, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000000258, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000A0B0, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 4520
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1781475292541,"processId":20788,"allocatedMemory":10270976,"memoryLabels":[{"Default":29313},{"Permanent":15524},{"NewDelete":68755},{"Thread":4230384},{"Manager":36733},{"VertexData":8},{"Geometry":816},{"Texture":160},{"Shader":79379},{"Material":24},{"GfxDevice":55257},{"Animation":392},{"Audio":2664},{"FreeType":8},{"FontEngine":736},{"Physics":2090},{"Physics2D":16},{"Serialization":592},{"Input":14984},{"JobScheduler":33024},{"TextLib":216},{"Mono":32},{"ScriptingNativeRuntime":155060},{"BaseObject":1620336},{"Resource":1336},{"Renderer":3000},{"Transform":4685},{"File":1016},{"WebCam":616},{"Culling":32},{"Terrain":11394},{"Wind":24},{"STL":40},{"String":35677},{"DynamicArray":80893},{"HashMap":62088},{"Utility":2661766},{"Curl":2559},{"PoolAlloc":2056},{"AI":40},{"TypeTree":5341},{"ScriptManager":512},{"RuntimeInitializeOnLoadManager":64},{"SpriteAtlas":112},{"GI":7792},{"Director":8240},{"CloudService":11808},{"WebRequest":6682},{"VR":47994},{"SceneManager":504},{"Video":64},{"LazyScriptCache":32},{"Camera":17},{"Secure":2113},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":384},{"Hierarchy":608},{"CoreStats":13032},{"Identifiers":12960},{"Gui":96},{"EditorUtility":87993},{"VersionControl":4},{"Undo":947},{"AssetDatabase":456289},{"EditorGi":328},{"UnityConnect":29208},{"Upm":1896},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":211},{"ProfilerEditor":9746},{"CoreBusinessMetrics":2866},{"Licensing":664},{"AssetReference":32},{"IPCStream":32}]}
+~StackAllocator(ALLOC_TEMP_MAIN) m_LastAlloc not NULL. Did you forget to call FreeAllStackAllocations()? To get more information, run app with -diag-temp-memory-leak-validation cmd line argument

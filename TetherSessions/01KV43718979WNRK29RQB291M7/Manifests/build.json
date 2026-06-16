@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "bm_01KV45AMJT3VTPT67N8JWA8N2R",
+  "sessionId": "01KV43718979WNRK29RQB291M7",
+  "createdAt": "2026-06-14T22:51:35.3865046\u002B00:00",
+  "artifact": {
+    "fileName": "TetherSampleMinimal_v0.1.0_master_StandaloneWindows64_Mono2x_2026-06-15.apk",
+    "absolutePath": "C:\\Users\\mikle\\Desktop\\Vision\\Tether\\samples\\UnityProject.Minimal\\Builds\\TetherSampleMinimal_v0.1.0_master_StandaloneWindows64_Mono2x_2026-06-15.apk",
+    "sizeBytes": 667648,
+    "sha256": "835d92352fdb672e6c667fe5398ebb2f91db9f9bdf8975dab5e6a2b85c16cead",
+    "mtimeUtc": "2026-06-14T22:51:34.2575508Z",
+    "stamped": false
+  },
+  "sourceContext": {
+    "vcs": "git",
+    "branch": "master",
+    "commit": "",
+    "commitShort": "",
+    "dirty": true,
+    "untrackedCount": 12,
+    "modifiedCount": 0,
+    "ahead": 0,
+    "behind": 0,
+    "detachedHead": false,
+    "changedFiles": [
+      {
+        "status": "?",
+        "path": ".gitignore"
+      },
+      {
+        "status": "?",
+        "path": ".gitkeep"
+      },
+      {
+        "status": "?",
+        "path": ".vscode/"
+      },
+      {
+        "status": "?",
+        "path": "Assembly-CSharp-Editor.csproj"
+      },
+      {
+        "status": "?",
+        "path": "Assets/"
+      },
+      {
+        "status": "?",
+        "path": "Packages/"
+      },
+      {
+        "status": "?",
+        "path": "ProjectSettings/"
+      },
+      {
+        "status": "?",
+        "path": "README.md"
+      },
+      {
+        "status": "?",
+        "path": "Relay.Unity.Editor.csproj"
+      },
+      {
+        "status": "?",
+        "path": "Tether.Editor.csproj"
+      },
+      {
+        "status": "?",
+        "path": "TetherSessions/"
+      },
+      {
+        "status": "?",
+        "path": "UnityProject.Minimal.sln"
+      }
+    ]
+  },
+  "buildContext": {
+    "schemaVersion": 1,
+    "unityVersion": "6000.3.6f1",
+    "target": "StandaloneWindows64",
+    "scriptingBackend": "Mono2x",
+    "buildStartedAt": "2026-06-14T19:51:32.3104119Z",
+    "buildFinishedAt": "2026-06-14T19:51:35.1747351Z",
+    "buildSucceeded": true,
+    "additionalSettings": {
+      "bundleIdentifier": "com.TetherSample.TetherSampleMinimal",
+      "productName": "TetherSampleMinimal",
+      "companyName": "TetherSample",
+      "applicationIdentifier": "com.TetherSample.TetherSampleMinimal",
+      "colorSpace": "Gamma",
+      "apiCompatibilityLevel": "NET_Standard_2_0",
+      "minSdkVersion": "AndroidApiLevel29",
+      "targetSdkVersion": "AndroidApiLevelAuto",
+      "targetArchitectures": "ARM64"
+    }
+  },
+  "tetherPackageVersion": "0.1.0",
+  "projectId": "0fe297af596805a7c533954162027a350013204161f2e40d259c8d0b8b2cc57e"
+}

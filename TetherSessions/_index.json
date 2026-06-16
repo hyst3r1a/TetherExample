@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "sessions": [
+    {
+      "id": "01KV43718979WNRK29RQB291M7",
+      "name": "TESTING",
+      "projectName": "TetherSampleMinimal",
+      "lifecycle": "Built",
+      "createdAt": "2026-06-14T22:14:40.1374282\u002B00:00",
+      "updatedAt": "2026-06-15T03:45:44.5804171\u002B00:00",
+      "artifactFileName": "TetherSampleMinimal_v0.1.0_master_StandaloneWindows64_Mono2x_2026-06-15.apk",
+      "branch": "master",
+      "commitShort": "",
+      "sameCommitStatus": "Unknown",
+      "trash": false,
+      "stamped": false
+    }
+  ]
+}

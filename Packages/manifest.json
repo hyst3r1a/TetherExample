@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "com.boxqkrtm.ide.cursor": "https://github.com/boxqkrtm/com.unity.ide.cursor.git",
+    "com.relay.unity": "file:../../../../ClaudeUnityLint/packages/com.relay.unity",
+    "com.tether.cockpit": "file:../../../src/Tether.Editor",
+    "com.unity.multiplayer.center": "1.0.1",
+    "com.unity.modules.accessibility": "1.0.0",
+    "com.unity.modules.adaptiveperformance": "1.0.0",
+    "com.unity.modules.androidjni": "1.0.0",
+    "com.unity.modules.unityanalytics": "1.0.0",
+    "com.unity.modules.vectorgraphics": "1.0.0"
+  }
+}

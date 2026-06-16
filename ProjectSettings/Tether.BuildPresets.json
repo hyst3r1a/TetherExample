@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "presets": [
+    {
+      "schemaVersion": 1,
+      "name": "Quest Dev",
+      "target": "Android",
+      "scriptingBackend": "IL2CPP",
+      "developmentBuild": true,
+      "scriptingDefines": [
+        "TETHER_DEV"
+      ],
+      "createdAt": "2026-06-12T16:12:29.2448210\u002B00:00"
+    },
+    {
+      "schemaVersion": 1,
+      "name": "Quest Dev (copy)",
+      "target": "Android",
+      "scriptingBackend": "IL2CPP",
+      "developmentBuild": true,
+      "scriptingDefines": [
+        "TETHER_DEV"
+      ],
+      "createdAt": "2026-06-15T03:53:05.9117712\u002B00:00"
+    }
+  ]
+}

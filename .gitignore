@@ -1,0 +1,28 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+Output/
+*.apk
+*.aab
+*.unitypackage
+*.tmp
+
+# Tether outputs (tracked session data should stay in git if desired,
+# but build outputs should not)
+TetherSessions/_logs/
+TetherSessions/_trash/
+TetherSessions/*/Evidence/
+
+# VS / Rider
+.vs/
+.idea/
+*.user
+
+# OS
+.DS_Store
+Thumbs.db

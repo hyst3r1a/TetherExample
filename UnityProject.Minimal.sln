@@ -1,0 +1,32 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tether.Editor", "Tether.Editor.csproj", "{EFD78473-A74B-4BBB-8FD7-81A03EB5EE4F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Relay.Unity.Editor", "Relay.Unity.Editor.csproj", "{F9B69051-F877-0C3D-5FBD-8AABE50FAB73}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{D1341441-A0F5-27E7-BE42-0E479BA0939A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EFD78473-A74B-4BBB-8FD7-81A03EB5EE4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EFD78473-A74B-4BBB-8FD7-81A03EB5EE4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EFD78473-A74B-4BBB-8FD7-81A03EB5EE4F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EFD78473-A74B-4BBB-8FD7-81A03EB5EE4F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F9B69051-F877-0C3D-5FBD-8AABE50FAB73}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9B69051-F877-0C3D-5FBD-8AABE50FAB73}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9B69051-F877-0C3D-5FBD-8AABE50FAB73}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9B69051-F877-0C3D-5FBD-8AABE50FAB73}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D1341441-A0F5-27E7-BE42-0E479BA0939A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1341441-A0F5-27E7-BE42-0E479BA0939A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1341441-A0F5-27E7-BE42-0E479BA0939A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1341441-A0F5-27E7-BE42-0E479BA0939A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

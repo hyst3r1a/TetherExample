@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "bq_01KV436RA8B7S6ZQ77S2153WS8",
+  "state": "succeeded",
+  "priority": 0,
+  "target": "Android",
+  "projectRoot": "C:\\Users\\mikle\\Desktop\\Vision\\Tether\\samples\\UnityProject.Minimal",
+  "attempt": 1,
+  "createdAt": "2026-06-14T22:14:30.9842153\u002B00:00",
+  "startedAt": "2026-06-14T22:14:33.0967815\u002B00:00",
+  "finishedAt": "2026-06-14T22:14:52.6434974\u002B00:00",
+  "workerPid": 26832,
+  "sessionId": "01KV43718979WNRK29RQB291M7",
+  "allowConcurrentClone": false,
+  "sourceMode": "snapshot"
+}

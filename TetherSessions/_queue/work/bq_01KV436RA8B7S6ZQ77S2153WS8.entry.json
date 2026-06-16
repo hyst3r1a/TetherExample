@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "requestId": "bq_01KV436RA8B7S6ZQ77S2153WS8",
+  "outputDir": "C:\\Users\\mikle\\Desktop\\Vision\\Tether\\samples\\UnityProject.Minimal\\Builds",
+  "sourceContext": {
+    "vcs": "git",
+    "branch": "master",
+    "commit": "",
+    "commitShort": "",
+    "dirty": true,
+    "untrackedCount": 12,
+    "modifiedCount": 0,
+    "ahead": 0,
+    "behind": 0,
+    "detachedHead": false
+  }
+}
